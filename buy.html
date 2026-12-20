@@ -1,133 +1,74 @@
 <!DOCTYPE html>
-<html lang="fr">
+
+<html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Acheter La Grande Révélation</title>
-
-  <style>
-    body {
-      font-family: system-ui, sans-serif;
-      background-color: #f9f9f9;
-      padding: 2rem;
-      text-align: center;
-    }
-    h1 {
-      margin-bottom: 1rem;
-    }
-    p {
-      font-size: 1.1rem;
-      margin-bottom: 2rem;
-    }
-    .store-grid {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 2rem;
-    }
-    .store-grid a {
-      display: inline-block;
-      width: 160px;
-      height: 50px;
-      background-color: white;
-      border: 1px solid #ccc;
-      border-radius: 8px;
-      padding: 0.5rem;
-      transition: transform 0.2s ease;
-    }
-    .store-grid a:hover {
-      transform: scale(1.05);
-    }
-    .store-grid img {
-      max-height: 100%;
-      max-width: 100%;
-      object-fit: contain;
-    }
-    @media (max-width: 600px) {
-      .store-grid a {
-        width: 120px;
-        height: 40px;
-      }
-    }
-  </style>
-
-  <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-8NC7FKHZFN"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-8NC7FKHZFN');
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Choose your edition | The Great Revelation</title>
+<link href="style.css" rel="stylesheet"/>
+<script>
+    // If the user already chose a language, send them there automatically.
+    (function () {
+      try {
+        var lang = localStorage.getItem("tgr_lang");
+        if (lang === "en") window.location.replace("en/buy.html" + window.location.search + window.location.hash);
+        if (lang === "fr") window.location.replace("fr/buy.html" + window.location.search + window.location.hash);
+      } catch (e) {}
+    })();
   </script>
-
-  <!-- Meta Pixel Code -->
-  <script>
-  !function(f,b,e,v,n,t,s)
-  {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-  n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-  if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-  n.queue=[];t=b.createElement(e);t.async=!0;
-  t.src=v;s=b.getElementsByTagName(e)[0];
-  s.parentNode.insertBefore(t,s)}(window, document,'script',
-  'https://connect.facebook.net/en_US/fbevents.js');
-  fbq('init', '1705908256822029');
-  fbq('track', 'PageView');
-  </script>
-  <noscript><img height="1" width="1" style="display:none"
-  src="https://www.facebook.com/tr?id=1705908256822029&ev=PageView&noscript=1"
-  /></noscript>
-  <!-- End Meta Pixel Code -->
-
 </head>
-
 <body>
-  <h1>Acheter <em>La Grande Révélation</em></h1>
-  <p style="font-size: 1rem; color: #666;">
-    Désormais disponible sur 9 plateformes internationales
-  </p>
-
-  <div class="store-grid">
-    <a href="https://amzn.eu/d/6KCCjNR" target="_blank" rel="noopener">
-      <img src="https://upload.wikimedia.org/wikipedia/commons/a/a9/Amazon_logo.svg" alt="Amazon">
-      <div>Amazon</div>
+<!-- Bandroll -->
+<nav style="display:flex; justify-content:center; align-items:center; gap:18px; flex-wrap:wrap;">
+<a href="en/buy.html" onclick="localStorage.setItem('tgr_lang','en')" style="display:inline-flex; align-items:center; gap:6px;">
+<img alt="English" src="https://flagcdn.com/w20/gb.png" style="height:14px;"/>
+      EN
     </a>
-
-    <a href="https://books.apple.com/us/book/the-great-revelation/id6748311748" target="_blank" rel="noopener">
-      <img src="https://upload.wikimedia.org/wikipedia/commons/f/fa/Apple_logo_black.svg" alt="Apple Books">
-      <div>Apple Books</div>
+<a href="fr/buy.html" onclick="localStorage.setItem('tgr_lang','fr')" style="display:inline-flex; align-items:center; gap:6px;">
+<img alt="Français" src="https://flagcdn.com/w20/fr.png" style="height:14px;"/>
+      FR
     </a>
-
-    <a href="https://www.barnesandnoble.com/w/the-great-revelation-m-s-alaoui/1147793758?ean=2940181591479" target="_blank" rel="noopener">
-      <img src="/assets/logos/barnes-noble 4.png" alt="Barnes & Noble">
-      <div>Barnes &amp; Noble</div>
-    </a>
-
-    <a href="https://www.kobo.com/ww/en/ebook/the-great-revelation" target="_blank" rel="noopener">
-      <img src="/assets/logos/kobo 4.png" alt="Kobo">
-      <div>Kobo</div>
-    </a>
-
-    <a href="https://www.overdrive.com/media/12100914/the-great-revelation" target="_blank" rel="noopener">
-      <img src="/assets/logos/overdrive 4.png" alt="OverDrive">
-      <div>OverDrive</div>
-    </a>
-
-    <a href="https://www.everand.com/book/885431439/The-Great-Revelation-Unveiling-Humanity-s-Origin-and-True-Purpose" target="_blank" rel="noopener">
-      <img src="https://cdn-icons-png.flaticon.com/512/5968/5968831.png" alt="Everand (Scribd)">
-      <div>Everand (Scribd)</div>
-    </a>
-
-    <a href="https://www.storytel.com/tv/books/the-great-revelation-unveiling-humanitys-origin-and-true-purpose-11763537" target="_blank" rel="noopener">
-      <img src="https://www.storytel.com/favicon-32x32.png" alt="Storytel">
-      <div>Storytel</div>
-    </a>
-
-    <a href="https://marketplace.odilo.us/opac/?id=08291388#recordCard" target="_blank" rel="noopener">
-      <img src="/assets/logos/odilo 4.png" alt="Odilo">
-      <div>Odilo</div>
-    </a>
-  </div>
-
+</nav>
+<!-- Hero -->
+<section class="hero" style="padding-top: 60px;">
+<h1>The Great Revelation</h1>
+<p style="max-width: 820px;">
+      Choose your language. Your preference will be remembered for next time.
+    </p>
+<div style="margin-top: 26px; display:flex; justify-content:center; gap:14px; flex-wrap:wrap;">
+<a class="buy-button" href="en/buy.html" onclick="localStorage.setItem('tgr_lang','en')" style="display:inline-flex; align-items:center; gap:8px;">
+<img alt="English" src="https://flagcdn.com/w20/gb.png" style="height:16px;"/>
+        Continue in English
+      </a>
+<a class="buy-button" href="fr/buy.html" onclick="localStorage.setItem('tgr_lang','fr')" style="display:inline-flex; align-items:center; gap:8px;">
+<img alt="Français" src="https://flagcdn.com/w20/fr.png" style="height:16px;"/>
+        Continuer en français
+      </a>
+</div>
+<p style="margin-top: 18px; font-size: 1em; opacity: 0.9;">
+      You can switch languages anytime from the bandroll on each page.
+    </p>
+</section>
+<section class="section">
+<h2 style="text-align:center;">Quick access</h2>
+<p style="text-align:center; max-width: 820px; margin: 0 auto 18px;">
+      If you were sent to the wrong language, just click EN or FR above.  
+      To reset the remembered language, use the button below.
+    </p>
+<div style="text-align:center;">
+<a class="buy-button" href="#" onclick="localStorage.removeItem('tgr_lang'); alert('Language preference cleared.'); return false;" style="background-color:#555;">
+        Reset language choice
+      </a>
+</div>
+</section>
+<script>
+(function () {
+  var suffix = window.location.search + window.location.hash;
+  if (!suffix) return;
+  document.querySelectorAll('a[href="en/buy.html"], a[href="fr/buy.html"]').forEach(function (a) {
+    a.setAttribute('href', a.getAttribute('href') + suffix);
+  });
+})();
+</script>
 </body>
 </html>
-
